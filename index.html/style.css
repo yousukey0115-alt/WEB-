@@ -1,0 +1,716 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* ヘッダー */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+.nav {
+    display: flex;
+    gap: 35px;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.nav a:hover {
+    color: #999;
+}
+
+/* メインビジュアル */
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    padding: 80px 12%;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #999;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+.hero h2 {
+    font-size: 72px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+}
+
+.hero-content > p {
+    color: #aaa;
+    line-height: 2;
+}
+
+/* ボタン */
+.button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 15px 40px;
+    border: 1px solid white;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: white;
+    color: black;
+}
+
+/* ABOUT */
+.about {
+    padding: 100px 12%;
+    background-color: #111;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-bottom: 25px;
+    letter-spacing: 5px;
+}
+
+.about p {
+    color: #aaa;
+    line-height: 2;
+}
+/* スマートフォン対応 */
+@media screen and (max-width: 768px) {
+
+    /* ヘッダー */
+    .header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 25px 5%;
+    }
+
+    .nav {
+        gap: 18px;
+    }
+
+    .nav a {
+        font-size: 11px;
+    }
+
+    /* メインビジュアル */
+    .hero {
+        min-height: 550px;
+        padding: 60px 8%;
+    }
+
+    .hero h2 {
+        font-size: 42px;
+    }
+
+    .subtitle {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .hero-content > p {
+        font-size: 14px;
+    }
+
+    /* ABOUT */
+    .about {
+        padding: 70px 8%;
+    }
+
+    .about h2 {
+        font-size: 28px;
+    }
+
+    .about p {
+        font-size: 14px;
+    }
+
+}
+/* サービスセクション */
+.services {
+    padding: 100px 12%;
+    background-color: #080808;
+}
+
+.services h2 {
+    font-size: 35px;
+    letter-spacing: 5px;
+    margin-bottom: 50px;
+}
+
+/* CSS Grid */
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* カード */
+.service-card {
+    background-color: #171717;
+    padding: 45px 30px;
+    min-height: 220px;
+    border: 1px solid #333;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    background-color: #222;
+}
+
+.service-card h3 {
+    font-size: 18px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.service-card p {
+    color: #aaa;
+    line-height: 2;
+    font-size: 14px;
+}
+
+/* スマホ対応 */
+@media screen and (max-width: 768px) {
+    .services {
+        padding: 70px 8%;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* メニューボタン */
+.menu-button {
+    display: none;
+    background: none;
+    color: white;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+/* スマホ用メニュー */
+@media screen and (max-width: 768px) {
+
+    .header {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .menu-button {
+        display: block;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 85px;
+        right: 5%;
+        background: #171717;
+        padding: 25px;
+        gap: 25px;
+        z-index: 10;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+}
+/* スクロールアニメーション */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* 高級ブランド風ヒーロー */
+
+.hero {
+    min-height: 750px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 100px 12%;
+    overflow: hidden;
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.65)),
+    url("images/hero.jpg") center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero .subtitle {
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 7px;
+    margin-bottom: 35px;
+}
+
+.hero h2 {
+    font-size: clamp(48px, 7vw, 100px);
+    line-height: 1.25;
+    letter-spacing: 5px;
+    font-weight: 400;
+    margin-bottom: 35px;
+}
+
+.hero-content > p {
+    color: #aaa;
+    line-height: 2.2;
+    font-size: 15px;
+}
+
+.hero .button {
+    margin-top: 45px;
+    padding: 18px 45px;
+    font-size: 11px;
+    letter-spacing: 3px;
+    transition: all 0.4s ease;
+}
+
+.hero .button:hover {
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+.hero-number {
+    position: absolute;
+    right: 8%;
+    bottom: 60px;
+    display: flex;
+    gap: 15px;
+    color: #777;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+/* スマートフォン対応 */
+
+@media screen and (max-width: 768px) {
+    .hero {
+        min-height: 650px;
+        padding: 80px 8%;
+    }
+
+    .hero h2 {
+        font-size: 48px;
+        letter-spacing: 2px;
+    }
+
+    .hero-number {
+        right: 8%;
+        bottom: 30px;
+    }
+}
+/* パララックス効果 */
+
+.hero {
+    background-attachment: fixed;
+}
+
+/* 背景の見せ方 */
+
+.hero {
+    background-position: center;
+    background-size: cover;
+}
+/* 光が流れるボタン */
+
+.hero .button {
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.hero .button::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: white;
+    transition: 0.5s;
+    z-index: -1;
+}
+
+.hero .button:hover::before {
+    left: 0;
+}
+
+.hero .button:hover {
+    color: black;
+}
+/* 高級感のあるカード */
+
+.service-card {
+    position: relative;
+    transition: all 0.5s ease;
+    border: 1px solid #333;
+}
+
+.service-card:hover {
+    transform: translateY(-15px);
+    border-color: white;
+    box-shadow: 0 15px 40px rgba(255,255,255,0.08);
+}
+.service-card h3 {
+    transition: letter-spacing 0.4s ease;
+}
+
+.service-card:hover h3 {
+    letter-spacing: 5px;
+}
+/* 3Dカード */
+
+.service-card {
+    transform-style: preserve-3d;
+    transition: transform 0.2s ease;
+    will-change: transform;
+}
+/* プロ仕様のレスポンシブ対応 */
+
+@media screen and (max-width: 768px) {
+
+    /* ヘッダー */
+    .header {
+        padding: 20px 6%;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    /* メインビジュアル */
+    .hero {
+        min-height: 650px;
+        padding: 80px 8%;
+        background-attachment: scroll;
+    }
+
+    .hero h2 {
+        font-size: clamp(38px, 10vw, 52px);
+        letter-spacing: 1px;
+    }
+
+    .hero-content > p {
+        font-size: 13px;
+    }
+
+    .hero .button {
+        padding: 15px 25px;
+        font-size: 10px;
+    }
+
+    /* ABOUT */
+    .about {
+        padding: 70px 8%;
+    }
+
+    /* サービス */
+    .services {
+        padding: 70px 8%;
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .service-card {
+        min-height: 180px;
+    }
+
+    /* 3Dアニメーションを無効化 */
+    .service-card {
+        transform: none;
+    }
+
+    .hero-number {
+        bottom: 25px;
+    }
+}
+
+/* タブレット対応 */
+
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+
+    .hero h2 {
+        font-size: 65px;
+    }
+
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+/* モーダルウィンドウ */
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.4s;
+}
+
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal-content {
+    background: #151515;
+    border: 1px solid #444;
+    padding: 60px;
+    width: 90%;
+    max-width: 550px;
+    position: relative;
+    transform: translateY(30px);
+    transition: 0.4s;
+}
+
+.modal.active .modal-content {
+    transform: translateY(0);
+}
+
+.modal-content h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.modal-content p {
+    color: #aaa;
+    line-height: 1.8;
+}
+
+.modal-close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .modal-content {
+        padding: 40px 25px;
+    }
+}
+/* お問い合わせフォーム */
+.contact {
+    padding: 120px 12%;
+    background: #101010;
+}
+
+.contact h2 {
+    font-size: 45px;
+    margin: 20px 0 40px;
+}
+
+.contact form {
+    max-width: 650px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact input,
+.contact textarea {
+    background: #181818;
+    border: 1px solid #444;
+    padding: 18px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+    border-color: white;
+}
+
+.contact textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.contact button {
+    cursor: pointer;
+    width: fit-content;
+}
+
+#formMessage {
+    margin-top: 20px;
+    color: white;
+}
+/* フッター */
+.footer {
+    background: #050505;
+    padding: 80px 12% 30px;
+    border-top: 1px solid #252525;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    padding-bottom: 70px;
+}
+
+.footer-brand h2 {
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+.footer-brand p {
+    color: #777;
+    font-size: 11px;
+    margin-top: 15px;
+    letter-spacing: 3px;
+}
+
+.footer-links,
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    font-size: 12px;
+    color: #777;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: #888;
+    transform: translateX(5px);
+}
+
+.footer-bottom {
+    border-top: 1px solid #252525;
+    padding-top: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #666;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+@media screen and (max-width: 768px) {
+    .footer {
+        padding: 60px 8% 25px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* ローディング画面 */
+.loader {
+    position: fixed;
+    inset: 0;
+    background: #080808;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 1s ease, visibility 1s ease;
+}
+
+.loader h2 {
+    font-size: 35px;
+    letter-spacing: 8px;
+    animation: loaderText 1.5s ease infinite alternate;
+}
+
+.loader p {
+    font-size: 10px;
+    letter-spacing: 5px;
+    color: #777;
+    margin-top: 15px;
+}
+
+.loader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+@keyframes loaderText {
+    from {
+        opacity: 0.3;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* スムーズスクロール */
+html {
+    scroll-behavior: smooth;
+}

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY BRAND</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="logo">MY BRAND</h1>
+
+        <button class="menu-button" id="menuButton">
+            ☰
+        </button>
+
+        <nav class="nav" id="navMenu">
+            <a href="#about">ABOUT</a>
+            <a href="#service">SERVICE</a>
+            <a href="#contact">CONTACT</a>
+        </nav>
+    </header>
+
+    <main>
+<section class="hero">
+    <div class="hero-content">
+        <p class="subtitle">DESIGN THE FUTURE</p>
+
+        <h2>
+            美しさは、<br>
+            細部に宿る。
+        </h2>
+
+        <p>
+            私たちはデザインとテクノロジーで、<br>
+            新しい価値と体験を創造します。
+        </p>
+
+        <a href="#about" class="button">DISCOVER MORE ↗</a>
+    </div>
+
+    <div class="hero-number">
+        <span>01</span>
+        <span>—</span>
+        <span>03</span>
+    </div>
+</section>
+
+        <section class="about reveal" id="about">
+            <h2>ABOUT US</h2>
+            <p>私たちはデザインとテクノロジーの可能性を追求します。</p>
+            <button id="changeButton">READ MORE</button>
+<p id="message"></p>
+        </section>
+
+        <section class="services" id="service">
+            <h2>OUR SERVICES</h2>
+
+            <div class="service-grid" id="serviceGrid"></div>
+        </section>
+        <section class="contact" id="contact">
+
+    <p class="subtitle">GET IN TOUCH</p>
+
+    <h2>CONTACT US</h2>
+
+    <form id="contactForm">
+
+        <input type="text" id="userName" placeholder="お名前" required>
+
+        <input type="email" id="userEmail" placeholder="メールアドレス" required>
+
+        <textarea id="userMessage" placeholder="お問い合わせ内容" required></textarea>
+
+        <button type="submit" class="button">
+            SEND MESSAGE ↗
+        </button>
+
+    </form>
+
+    <p id="formMessage"></p>
+
+</section>
+    </main>
+    <!-- フッター -->
+<footer class="footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+            <h2>MY BRAND</h2>
+            <p>DESIGN THE FUTURE.</p>
+        </div>
+
+        <div class="footer-links">
+            <h3>MENU</h3>
+            <a href="#about">ABOUT</a>
+            <a href="#service">SERVICE</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+
+        <div class="footer-social">
+            <h3>FOLLOW US</h3>
+            <a href="#">INSTAGRAM ↗</a>
+            <a href="#">X ↗</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 MY BRAND. ALL RIGHTS RESERVED.</p>
+        <p>DESIGNED WITH PASSION.</p>
+    </div>
+
+</footer>
+<!-- モーダルウィンドウ -->
+<div class="modal" id="modal">
+    <div class="modal-content">
+        <button class="modal-close" id="modalClose">×</button>
+        <p class="subtitle">OUR SERVICE</p>
+        <h2 id="modalTitle">WEB DESIGN</h2>
+        <p id="modalDescription">サービスの詳細です。</p>
+    </div>
+</div>
+    <script src="script.js"></script>
+</body>
+<!-- ローディング画面 -->
+<div class="loader" id="loader">
+    <h2>MY BRAND</h2>
+    <p>DESIGN THE FUTURE</p>
+</div>
+</html>
